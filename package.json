@@ -8,7 +8,7 @@
     "alpinejs": "^3.17.6",
     "concurrently": "^10.1.0",
     "tailwindcss": "^4.3.5",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "scripts": {
     "install": "node install.js",
