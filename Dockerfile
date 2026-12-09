@@ -9,7 +9,7 @@
 
 # ---------- build ----------
 FROM node:22-bookworm-slim AS build
-ARG HUGO_VERSION=0.170.1
+ARG HUGO_VERSION=0.172.0
 
 # Hugo publishes per-architecture tarballs. Hardcoding linux-amd64 breaks every
 # arm64 build (Apple Silicon, Graviton, Ampere) at this layer: the installed
